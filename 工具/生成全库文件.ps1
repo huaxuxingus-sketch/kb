@@ -1,5 +1,5 @@
 ﻿# 把整个知识库拼成一个文件 all.md，方便手机上的 AI 一次读完
-# 用法：右键「使用 PowerShell 运行」，或在本目录执行 .\生成全库文件.ps1
+# 注意：Windows 自带的 PowerShell 默认禁止运行脚本，需要由我（AI）来执行，不用你双击
 
 $root = Split-Path -Parent $PSScriptRoot
 $out  = Join-Path $root 'all.md'
@@ -24,9 +24,9 @@ foreach ($f in $files) {
     [void]$sb.AppendLine('')
     [void]$sb.AppendLine("## 文件：$rel")
     [void]$sb.AppendLine('')
-    [void]$sb.AppendLine((Get-Content $f.FullName -Raw))
+    [void]$sb.AppendLine((Get-Content $f.FullName -Raw -Encoding UTF8))
 }
 
-Set-Content -Path $out -Value $sb.ToString() -Encoding UTF8
+[System.IO.File]::WriteAllText($out, $sb.ToString(), (New-Object System.Text.UTF8Encoding $false))
 $kb = [math]::Round((Get-Item $out).Length / 1KB, 1)
 Write-Host "已生成 all.md（$($files.Count) 篇，$kb KB）" -ForegroundColor Green
