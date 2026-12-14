@@ -1,6 +1,6 @@
 # 我的知识库（全量导出）
 
-更新时间：2026-12-14 16:25
+更新时间：2026-12-14 16:49
 共 4 篇
 
 ---
@@ -112,16 +112,22 @@
 
 **① 能看**：装 GitHub App，登录后打开这个仓库，所有笔记都能读能改。
 
-**② 能问 AI**：手机浏览器打开这个链接（收藏它）：
+**② 能问 AI**：把下面这个链接丢给 ChatGPT / Claude / 豆包（收藏到手机）：
 
 ```
-https://cdn.jsdelivr.net/gh/<你的用户名>/kb@main/all.md
+https://raw.githubusercontent.com/huaxuxingus-sketch/kb/main/all.md
 ```
 
-把链接丢给 ChatGPT / Claude / 豆包，问「根据这个链接里的内容，xxx 怎么办」。
+备用链接（上面那个打不开时用）：
+
+```
+https://cdn.jsdelivr.net/gh/huaxuxingus-sketch/kb@main/all.md
+```
+
+问法：「根据这个链接里的内容，xxx 怎么办」。
 `all.md` 是整个库拼成的一个文件，AI 一次就能读完，不会漏。
 
-（链接里的 `<你的用户名>` 等你建好仓库我会帮你填死，你只管收藏。）
+> 注意：是让 **AI 去下载**这个文件，不是你的手机去下载。所以手机能不能直接打开不重要，AI 那边能联网就能读到。
 
 ## 什么时候需要更新 all.md
 
