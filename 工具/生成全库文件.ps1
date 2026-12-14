@@ -1,4 +1,4 @@
-# 把整个知识库拼成一个文件 all.md，方便手机上的 AI 一次读完
+﻿# 把整个知识库拼成一个文件 all.md，方便手机上的 AI 一次读完
 # 用法：右键「使用 PowerShell 运行」，或在本目录执行 .\生成全库文件.ps1
 
 $root = Split-Path -Parent $PSScriptRoot
